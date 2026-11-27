@@ -1,0 +1,655 @@
+{
+  "seed": 42,
+  "m_steps": 78,
+  "certification": {
+    "n_bars": 50000,
+    "true_vol_pct": 20.0,
+    "mean_sq_range": 0.00043873809261127703,
+    "theory_sq_range": 0.0004400934479745684,
+    "pct_error": -0.3079699026488858,
+    "naive_pct_error": -14.761157358240752,
+    "mean_range": 0.020066365873071146
+  },
+  "scoreboard": {
+    "0.15": {
+      "stats": {
+        "close_to_close": {
+          "bias": -0.41308279038792506,
+          "std": 2.560335480910094,
+          "variance": 6.555317774807124,
+          "rmse": 2.589228477224913,
+          "mean_estimate": 14.586917209612075,
+          "relative_efficiency": 1.0
+        },
+        "parkinson": {
+          "bias": -0.17710195036916687,
+          "std": 1.1099834366684247,
+          "variance": 1.2320632296782466,
+          "rmse": 1.1221949265036573,
+          "mean_estimate": 14.822898049630833,
+          "relative_efficiency": 5.320601749083158
+        },
+        "garman_klass": {
+          "bias": -0.15409922272582932,
+          "std": 0.9047619342346962,
+          "variance": 0.8185941576401087,
+          "rmse": 0.9163034873297604,
+          "mean_estimate": 14.84590077727417,
+          "relative_efficiency": 8.008019253038867
+        },
+        "rogers_satchell": {
+          "bias": -0.1534727528430757,
+          "std": 1.017253426421649,
+          "variance": 1.0348045335665852,
+          "rmse": 1.0270876647037464,
+          "mean_estimate": 14.846527247156924,
+          "relative_efficiency": 6.334836736956872
+        },
+        "yang_zhang": {
+          "bias": -0.14681233706373575,
+          "std": 0.9629973213715118,
+          "variance": 0.9273638409687068,
+          "rmse": 0.9725361126866154,
+          "mean_estimate": 14.853187662936264,
+          "relative_efficiency": 7.068765769387301
+        },
+        "wick": {
+          "bias": -0.0441790549729717,
+          "std": 1.4403967872839967,
+          "variance": 2.0747429048180592,
+          "rmse": 1.4386726118313498,
+          "mean_estimate": 14.955820945027028,
+          "relative_efficiency": 3.1595807652042462
+        },
+        "designed": {
+          "bias": -0.15078897814420777,
+          "std": 0.924992424832328,
+          "variance": 0.85561098599719,
+          "rmse": 0.935679574056725,
+          "mean_estimate": 14.849211021855792,
+          "relative_efficiency": 7.661563353078139
+        }
+      },
+      "crossover_days": {
+        "close_to_close": 200.0,
+        "parkinson": 37.58973316025087,
+        "garman_klass": 24.974964929574114,
+        "rogers_satchell": 31.571452952089178,
+        "yang_zhang": 28.293482416143966,
+        "wick": 63.299537141938295,
+        "designed": 26.104332860426876
+      }
+    },
+    "0.20": {
+      "stats": {
+        "close_to_close": {
+          "bias": -0.5507770538505703,
+          "std": 3.413780641213462,
+          "variance": 11.653898266323795,
+          "rmse": 3.4523046362998873,
+          "mean_estimate": 19.44922294614943,
+          "relative_efficiency": 1.0
+        },
+        "parkinson": {
+          "bias": -0.23613593382555464,
+          "std": 1.4799779155578956,
+          "variance": 2.190334630539094,
+          "rmse": 1.4962599020048726,
+          "mean_estimate": 19.763864066174445,
+          "relative_efficiency": 5.3206017490831945
+        },
+        "garman_klass": {
+          "bias": -0.20546563030110931,
+          "std": 1.2063492456462575,
+          "variance": 1.4552785024712944,
+          "rmse": 1.2217379831063429,
+          "mean_estimate": 19.79453436969889,
+          "relative_efficiency": 8.008019253038935
+        },
+        "rogers_satchell": {
+          "bias": -0.20463033712410095,
+          "std": 1.3563379018955288,
+          "variance": 1.8396525041183653,
+          "rmse": 1.369450219604992,
+          "mean_estimate": 19.7953696628759,
+          "relative_efficiency": 6.334836736956911
+        },
+        "yang_zhang": {
+          "bias": -0.19574978275164412,
+          "std": 1.2839964284953442,
+          "variance": 1.6486468283887998,
+          "rmse": 1.2967148169154823,
+          "mean_estimate": 19.804250217248356,
+          "relative_efficiency": 7.068765769387365
+        },
+        "wick": {
+          "bias": -0.058905406630632484,
+          "std": 1.920529049711999,
+          "variance": 3.6884318307876733,
+          "rmse": 1.9182301491084697,
+          "mean_estimate": 19.941094593369368,
+          "relative_efficiency": 3.1595807652042405
+        },
+        "designed": {
+          "bias": -0.20105197085894488,
+          "std": 1.2333232331097663,
+          "variance": 1.5210861973283272,
+          "rmse": 1.2475727654089623,
+          "mean_estimate": 19.798948029141055,
+          "relative_efficiency": 7.661563353078205
+        }
+      },
+      "crossover_days": {
+        "close_to_close": 200.0,
+        "parkinson": 37.58973316025062,
+        "garman_klass": 24.974964929573904,
+        "rogers_satchell": 31.571452952088983,
+        "yang_zhang": 28.29348241614371,
+        "wick": 63.29953714193841,
+        "designed": 26.104332860426652
+      }
+    },
+    "0.30": {
+      "stats": {
+        "close_to_close": {
+          "bias": -0.8261655807758572,
+          "std": 5.120670961820191,
+          "variance": 26.221271099228524,
+          "rmse": 5.17845695444983,
+          "mean_estimate": 29.173834419224143,
+          "relative_efficiency": 1.0
+        },
+        "parkinson": {
+          "bias": -0.35420390073833374,
+          "std": 2.219966873336848,
+          "variance": 4.928252918712981,
+          "rmse": 2.2443898530073136,
+          "mean_estimate": 29.645796099261666,
+          "relative_efficiency": 5.32060174908317
+        },
+        "garman_klass": {
+          "bias": -0.30819844545165864,
+          "std": 1.80952386846939,
+          "variance": 3.2743766305604263,
+          "rmse": 1.8326069746595186,
+          "mean_estimate": 29.69180155454834,
+          "relative_efficiency": 8.008019253038897
+        },
+        "rogers_satchell": {
+          "bias": -0.3069455056861514,
+          "std": 2.0345068528432946,
+          "variance": 4.139218134266327,
+          "rmse": 2.054175329407489,
+          "mean_estimate": 29.69305449431385,
+          "relative_efficiency": 6.3348367369569
+        },
+        "yang_zhang": {
+          "bias": -0.2936246741274715,
+          "std": 1.9259946427430206,
+          "variance": 3.709455363874816,
+          "rmse": 1.9450722253732275,
+          "mean_estimate": 29.70637532587253,
+          "relative_efficiency": 7.068765769387331
+        },
+        "wick": {
+          "bias": -0.08835810994594695,
+          "std": 2.880793574567997,
+          "variance": 8.298971619272258,
+          "rmse": 2.877345223662703,
+          "mean_estimate": 29.911641890054053,
+          "relative_efficiency": 3.1595807652042414
+        },
+        "designed": {
+          "bias": -0.3015779562884191,
+          "std": 1.8499848496646527,
+          "variance": 3.422443943988748,
+          "rmse": 1.8713591481134466,
+          "mean_estimate": 29.69842204371158,
+          "relative_efficiency": 7.661563353078175
+        }
+      },
+      "crossover_days": {
+        "close_to_close": 200.0,
+        "parkinson": 37.589733160250795,
+        "garman_klass": 24.97496492957402,
+        "rogers_satchell": 31.571452952089036,
+        "yang_zhang": 28.29348241614385,
+        "wick": 63.299537141938394,
+        "designed": 26.104332860426755
+      }
+    }
+  },
+  "stress": {
+    "clean": {
+      "true_vol_pct": 20.0,
+      "bias_pct": {
+        "close_to_close": -0.07698339878395899,
+        "parkinson": -0.07794548447034444,
+        "garman_klass": -0.07852559898328337,
+        "rogers_satchell": -0.10660462608608867,
+        "yang_zhang": -0.10297272039563765,
+        "wick": -0.06583994225597678,
+        "designed": -0.09168824324382285
+      },
+      "rmse_pct": {
+        "close_to_close": 0.8815604616717815,
+        "parkinson": 0.38351486206684315,
+        "garman_klass": 0.35715774900819025,
+        "rogers_satchell": 0.4141165919667587,
+        "yang_zhang": 0.3553007780279785,
+        "wick": 0.6285075142358383,
+        "designed": 0.36668351043316777
+      },
+      "mean_pct": {
+        "close_to_close": 19.92301660121604,
+        "parkinson": 19.922054515529656,
+        "garman_klass": 19.921474401016717,
+        "rogers_satchell": 19.89339537391391,
+        "yang_zhang": 19.897027279604362,
+        "wick": 19.934160057744023,
+        "designed": 19.908311756756177
+      },
+      "best": "yang_zhang",
+      "worst": "close_to_close"
+    },
+    "overnight_gaps": {
+      "true_vol_pct": 24.413111231467404,
+      "bias_pct": {
+        "close_to_close": -0.2879127795258789,
+        "parkinson": -4.5295292268016425,
+        "garman_klass": -4.481181355553698,
+        "rogers_satchell": -4.455693819904475,
+        "yang_zhang": 0.004610426546005186,
+        "wick": -4.36315823873386,
+        "designed": -3.4990306875252877
+      },
+      "rmse_pct": {
+        "close_to_close": 1.2881025349203135,
+        "parkinson": 4.5478419137408626,
+        "garman_klass": 4.492907851183126,
+        "rogers_satchell": 4.471135940578112,
+        "yang_zhang": 0.5117617006171388,
+        "wick": 4.396788209558696,
+        "designed": 3.516573897766387
+      },
+      "mean_pct": {
+        "close_to_close": 24.125198451941525,
+        "parkinson": 19.88358200466576,
+        "garman_klass": 19.931929875913706,
+        "rogers_satchell": 19.95741741156293,
+        "yang_zhang": 24.41772165801341,
+        "wick": 20.049952992733544,
+        "designed": 20.914080543942116
+      },
+      "best": "yang_zhang",
+      "worst": "parkinson"
+    },
+    "intraday_jumps": {
+      "true_vol_pct": 25.88435821108957,
+      "bias_pct": {
+        "close_to_close": -0.4313748835675426,
+        "parkinson": -2.370640634255917,
+        "garman_klass": -3.158222414255519,
+        "rogers_satchell": -3.590733095688364,
+        "yang_zhang": -3.1070548698846423,
+        "wick": -4.543368751206582,
+        "designed": -3.2765080714471004
+      },
+      "rmse_pct": {
+        "close_to_close": 1.2009569321946356,
+        "parkinson": 2.4159249228471236,
+        "garman_klass": 3.177520106498117,
+        "rogers_satchell": 3.615598073214612,
+        "yang_zhang": 3.127320102931917,
+        "wick": 4.57881475054347,
+        "designed": 3.295788746995957
+      },
+      "mean_pct": {
+        "close_to_close": 25.452983327522027,
+        "parkinson": 23.513717576833653,
+        "garman_klass": 22.72613579683405,
+        "rogers_satchell": 22.293625115401206,
+        "yang_zhang": 22.777303341204927,
+        "wick": 21.340989459882987,
+        "designed": 22.60785013964247
+      },
+      "best": "close_to_close",
+      "worst": "wick"
+    },
+    "drift": {
+      "true_vol_pct": 20.0,
+      "bias_pct": {
+        "close_to_close": 8.23272019454004,
+        "parkinson": 3.3843844532341087,
+        "garman_klass": 1.216203823412119,
+        "rogers_satchell": -0.12565385723352307,
+        "yang_zhang": 1.2906882897742022,
+        "wick": -2.294577854554529,
+        "designed": 0.8380805390240731
+      },
+      "rmse_pct": {
+        "close_to_close": 8.269348395060389,
+        "parkinson": 3.413749707527872,
+        "garman_klass": 1.2799875850643405,
+        "rogers_satchell": 0.45173003665046,
+        "yang_zhang": 1.3495558374529923,
+        "wick": 2.3421823883205986,
+        "designed": 0.9290733270922908
+      },
+      "mean_pct": {
+        "close_to_close": 28.23272019454004,
+        "parkinson": 23.38438445323411,
+        "garman_klass": 21.21620382341212,
+        "rogers_satchell": 19.874346142766477,
+        "yang_zhang": 21.290688289774202,
+        "wick": 17.70542214544547,
+        "designed": 20.838080539024073
+      },
+      "best": "rogers_satchell",
+      "worst": "close_to_close"
+    },
+    "discrete_m5": {
+      "true_vol_pct": 20.0,
+      "bias_pct": {
+        "close_to_close": 0.030967056239401103,
+        "parkinson": -4.865618001221689,
+        "garman_klass": -7.257360700904627,
+        "rogers_satchell": -7.7630684840858155,
+        "yang_zhang": -6.344271612852127,
+        "wick": -9.113644109156182,
+        "designed": -7.216639745491699
+      },
+      "rmse_pct": {
+        "close_to_close": 0.7127090326654423,
+        "parkinson": 4.880534289111476,
+        "garman_klass": 7.2638183314596585,
+        "rogers_satchell": 7.772370885830799,
+        "yang_zhang": 6.352685458786033,
+        "wick": 9.12686913146832,
+        "designed": 7.223791022010572
+      },
+      "mean_pct": {
+        "close_to_close": 20.0309670562394,
+        "parkinson": 15.134381998778311,
+        "garman_klass": 12.742639299095373,
+        "rogers_satchell": 12.236931515914184,
+        "yang_zhang": 13.655728387147873,
+        "wick": 10.886355890843818,
+        "designed": 12.7833602545083
+      },
+      "best": "close_to_close",
+      "worst": "wick"
+    },
+    "flat_deceptive": {
+      "true_vol_pct": 20.0,
+      "bias_pct": {
+        "close_to_close": -0.02629529650425866,
+        "parkinson": -2.185977378069783,
+        "garman_klass": -3.099021002078377,
+        "rogers_satchell": -2.2630688276634494,
+        "yang_zhang": -1.9203760366780038,
+        "wick": -2.2539804663000638,
+        "designed": -2.604747658907094
+      },
+      "rmse_pct": {
+        "close_to_close": 0.8986200797721245,
+        "parkinson": 2.2311327514992714,
+        "garman_klass": 3.120787882599241,
+        "rogers_satchell": 2.287018296006329,
+        "yang_zhang": 1.9538030070714871,
+        "wick": 2.295250179422112,
+        "designed": 2.625245824182663
+      },
+      "mean_pct": {
+        "close_to_close": 19.97370470349574,
+        "parkinson": 17.814022621930217,
+        "garman_klass": 16.900978997921623,
+        "rogers_satchell": 17.73693117233655,
+        "yang_zhang": 18.079623963321996,
+        "wick": 17.746019533699936,
+        "designed": 17.395252341092906
+      },
+      "best": "close_to_close",
+      "worst": "garman_klass"
+    }
+  },
+  "alarm": {
+    "threshold_pct": 21.213203435596427,
+    "old_vol_pct": 15.0,
+    "new_vol_pct": 30.0,
+    "shift_day": 40,
+    "trials": 200,
+    "estimators": {
+      "close_to_close": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 2.0,
+        "mean_days_until_alarm": 3.185,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "parkinson": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.41,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "garman_klass": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.29,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "rogers_satchell": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.355,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "yang_zhang": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.295,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "wick": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.71,
+        "median_days_to_confirm_extra": 2.0
+      },
+      "designed": {
+        "detection_rate_pct": 100.0,
+        "median_days_until_alarm": 1.0,
+        "mean_days_until_alarm": 1.295,
+        "median_days_to_confirm_extra": 2.0
+      }
+    }
+  },
+  "wick": {
+    "wick_share_of_range_pct": 50.0339617362226,
+    "lambda_mean": -0.001477838024986569,
+    "lambda_std": 0.3149684228982003,
+    "lambda_corr_next_day_return": 0.010800523609197525,
+    "wick_var_vol_pct": 20.018272137999432,
+    "lambda_corr_same_day_body": -0.001870583904717552,
+    "wick_share_jump_pct": 45.9883936842354,
+    "realized_experiment": {
+      "close_to_close": 19.930729495557713,
+      "parkinson": 18.580757617411145,
+      "garman_klass": 18.034274392679002,
+      "rogers_satchell": 18.00995592139113,
+      "yang_zhang": 18.30221997613912,
+      "realized": 20.07522460387591
+    },
+    "realized_experiment_true_vol_pct": 20.0
+  },
+  "reits": {
+    "CAR.UN.TO": {
+      "name": "Canadian Apartment Properties REIT",
+      "yahoo_symbol": "CAR-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 20.59924465695327,
+        "parkinson": 19.46190366700893,
+        "garman_klass": 19.474350362674954,
+        "rogers_satchell": 19.539292637404778,
+        "yang_zhang": 21.07744635743857
+      },
+      "overnight_share_pct": 14.372183462984845,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 50.49468650099267,
+      "avg_range_pct": 1.8760197618921024,
+      "recommended": "garman_klass",
+      "recommend_reason": "Overnight share, zero-range share, and drift are all within clean-data limits, so Garman-Klass is used: it was the most efficient estimator in the simulation scoreboard.",
+      "alarm_baseline_yz_vol_pct": 21.19534326739103,
+      "alarm_threshold_pct": 31.793014901086547,
+      "alarm_date": null,
+      "alarm_vol_pct": null,
+      "yz_first_half_pct": 23.097018575238483,
+      "yz_second_half_pct": 18.83550826152101,
+      "last_close": 31.010000228881836
+    },
+    "REI.UN.TO": {
+      "name": "RioCan REIT",
+      "yahoo_symbol": "REI-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 17.65516391126205,
+        "parkinson": 17.04347906451543,
+        "garman_klass": 17.172259266171146,
+        "rogers_satchell": 17.42090186976778,
+        "yang_zhang": 18.970932181841345
+      },
+      "overnight_share_pct": 17.648520942415768,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 52.534914228856934,
+      "avg_range_pct": 1.6323163124674842,
+      "recommended": "garman_klass",
+      "recommend_reason": "Overnight share, zero-range share, and drift are all within clean-data limits, so Garman-Klass is used: it was the most efficient estimator in the simulation scoreboard.",
+      "alarm_baseline_yz_vol_pct": 19.46216415712093,
+      "alarm_threshold_pct": 29.193246235681396,
+      "alarm_date": null,
+      "alarm_vol_pct": null,
+      "yz_first_half_pct": 21.443480859649895,
+      "yz_second_half_pct": 16.10961408493746,
+      "last_close": 21.15999984741211
+    },
+    "GRT.UN.TO": {
+      "name": "Granite REIT",
+      "yahoo_symbol": "GRT-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 21.116150450401346,
+        "parkinson": 21.30722022102268,
+        "garman_klass": 21.475427991635268,
+        "rogers_satchell": 21.948832950796287,
+        "yang_zhang": 24.88460847796649
+      },
+      "overnight_share_pct": 25.026042006747257,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 50.536564601832225,
+      "avg_range_pct": 2.030947590575148,
+      "recommended": "yang_zhang",
+      "recommend_reason": "Overnight moves are 25.0% of total variance, above the 25% limit. Yang-Zhang is the only estimator in this set built to include overnight moves.",
+      "alarm_baseline_yz_vol_pct": 22.7286599812191,
+      "alarm_threshold_pct": 34.09298997182865,
+      "alarm_date": "2025-04-07",
+      "alarm_vol_pct": 37.96197658207915,
+      "yz_first_half_pct": 26.695176029450923,
+      "yz_second_half_pct": 22.91771080384114,
+      "last_close": 83.69999694824219
+    },
+    "AP.UN.TO": {
+      "name": "Allied Properties REIT",
+      "yahoo_symbol": "AP-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 38.95060715581861,
+        "parkinson": 28.65769174029068,
+        "garman_klass": 28.536000917680056,
+        "rogers_satchell": 28.646810490801734,
+        "yang_zhang": 37.98512556825029
+      },
+      "overnight_share_pct": 42.493001366516026,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 50.22277386641165,
+      "avg_range_pct": 2.5552003814676056,
+      "recommended": "yang_zhang",
+      "recommend_reason": "Overnight moves are 42.5% of total variance, above the 25% limit. Yang-Zhang is the only estimator in this set built to include overnight moves.",
+      "alarm_baseline_yz_vol_pct": 25.54565273292397,
+      "alarm_threshold_pct": 38.318479099385954,
+      "alarm_date": "2025-11-27",
+      "alarm_vol_pct": 38.67717449941661,
+      "yz_first_half_pct": 28.903048568205232,
+      "yz_second_half_pct": 45.27036426055128,
+      "last_close": 4.03000020980835
+    },
+    "CHP.UN.TO": {
+      "name": "Choice Properties REIT",
+      "yahoo_symbol": "CHP-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 16.42319727738877,
+        "parkinson": 17.192635475960518,
+        "garman_klass": 17.636773329775117,
+        "rogers_satchell": 18.062232839587196,
+        "yang_zhang": 19.236981567286556
+      },
+      "overnight_share_pct": 17.63650344403123,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 53.41004320812185,
+      "avg_range_pct": 1.659053222321709,
+      "recommended": "garman_klass",
+      "recommend_reason": "Overnight share, zero-range share, and drift are all within clean-data limits, so Garman-Klass is used: it was the most efficient estimator in the simulation scoreboard.",
+      "alarm_baseline_yz_vol_pct": 18.47614680146925,
+      "alarm_threshold_pct": 27.714220202203872,
+      "alarm_date": null,
+      "alarm_vol_pct": null,
+      "yz_first_half_pct": 19.710167810854582,
+      "yz_second_half_pct": 18.75744301453392,
+      "last_close": 14.739999771118164
+    },
+    "SRU.UN.TO": {
+      "name": "SmartCentres REIT",
+      "yahoo_symbol": "SRU-UN.TO",
+      "start": "2023-10-30",
+      "end": "2026-10-30",
+      "n_days": 755,
+      "vols_pct": {
+        "close_to_close": 14.972959623734642,
+        "parkinson": 14.544912076855358,
+        "garman_klass": 14.56400103639687,
+        "rogers_satchell": 14.752389652756623,
+        "yang_zhang": 16.636364461044682
+      },
+      "overnight_share_pct": 22.302759469324478,
+      "zero_range_share_pct": 0.0,
+      "deceptive_share_pct": 0.0,
+      "wick_share_of_range_pct": 51.44588286320093,
+      "avg_range_pct": 1.3952852618809373,
+      "recommended": "garman_klass",
+      "recommend_reason": "Overnight share, zero-range share, and drift are all within clean-data limits, so Garman-Klass is used: it was the most efficient estimator in the simulation scoreboard.",
+      "alarm_baseline_yz_vol_pct": 17.017634811405532,
+      "alarm_threshold_pct": 25.5264522171083,
+      "alarm_date": "2025-04-14",
+      "alarm_vol_pct": 25.77568609018581,
+      "yz_first_half_pct": 19.074032378669198,
+      "yz_second_half_pct": 13.776853798425797,
+      "last_close": 27.0
+    }
+  }
+}

@@ -1,0 +1,8 @@
+estimator,detection_rate_pct,median_days_until_alarm,mean_days_until_alarm,median_days_to_confirm_extra
+close_to_close,100.0,2.0,3.185,2.0
+parkinson,100.0,1.0,1.41,2.0
+garman_klass,100.0,1.0,1.29,2.0
+rogers_satchell,100.0,1.0,1.355,2.0
+yang_zhang,100.0,1.0,1.295,2.0
+wick,100.0,1.0,1.71,2.0
+designed,100.0,1.0,1.295,2.0
